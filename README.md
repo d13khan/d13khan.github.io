@@ -50,6 +50,10 @@ I compared a direct transfer with a gravity-assist trajectory. The interactive v
 
 A growing archive of university laboratory experiments and computational studies, organized by semester and focused on methods, results and engineering lessons.
 
+## [MATLAB engineering utilities](projects/matlab-recovery/)
+
+Reusable functions recovered from prior project work in structures, composites, electrical machines, CFD and orbital mechanics. Each is documented with units, assumptions and verification status.
+
 ## Project notes
 
 The CAD views, photographs and flight data come from our team reports. Each project page distinguishes my work from team results. The FPV build is a personal project.
