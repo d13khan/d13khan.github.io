@@ -4,6 +4,8 @@
 
 Toronto Metropolitan University | Aerospace Engineering
 
+[Browse the recovered MATLAB engineering utilities](../matlab-recovery/).
+
 This collection documents engineering experiments, computational studies and lessons from my undergraduate work. Featured design projects are maintained separately in the [interactive portfolio](https://d13khan.github.io/).
 
 ## Spring 2024 — Materials characterization: alloy cooling curve
