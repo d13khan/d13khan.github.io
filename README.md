@@ -2,7 +2,9 @@
 
 **Aerospace Engineering · Toronto Metropolitan University · 2028**
 
-I work on mechanical design, composite fabrication, electronics assembly and flight testing.
+I work on mechanical design, manufacturing, composite fabrication and engineering analysis.
+
+**[Open the interactive portfolio website](https://d13khan.github.io/)** · [LinkedIn](https://www.linkedin.com/in/dewan-khan-674770265)
 
 ![Composite glider assembly](assets/glider.jpg)
 
@@ -48,4 +50,4 @@ I compared a direct transfer with a gravity-assist trajectory. The interactive v
 
 The CAD views, photographs and flight data come from our team reports. Each project page distinguishes my work from team results. The FPV build is a personal project.
 
-Open [index.html](index.html) locally in a browser for the interactive photo galleries.
+Visit the [live portfolio website](https://d13khan.github.io/) for interactive photo galleries and the orbital mechanics example. The project notes above contain supporting figures and MATLAB examples.
