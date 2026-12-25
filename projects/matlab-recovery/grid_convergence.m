@@ -17,7 +17,7 @@ phi_ext = (r21^p*phi1 - phi2) / (r21^p - 1);
 assert(all(phi1 ~= 0 & phi_ext ~= 0),'Relative error requires nonzero reference values.');
 ea = abs((phi1 - phi2) ./ phi1);
 e_ext = abs((phi_ext - phi1) ./ phi_ext);
-GCI = 1.25 * ea / (r21^p - 1);
+GCI = 3.0 * ea / (r21^p - 1); % Two-grid safety factor
 
 % Flag oscillatory or unequal-refinement cases for closer review.
 monotonic = (phi(:,1)-phi(:,2)).*(phi(:,2)-phi(:,3)) > 0;
