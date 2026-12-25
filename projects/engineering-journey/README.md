@@ -6,6 +6,22 @@ Toronto Metropolitan University | Aerospace Engineering
 
 This collection documents engineering experiments, computational studies and lessons from my undergraduate work. Featured design projects are maintained separately in the [interactive portfolio](https://d13khan.github.io/).
 
+## Spring 2024 — Materials characterization: alloy cooling curve
+**MTL200 · Materials science · Coursework data analysis**
+
+The materials-laboratory dataset contains 99 temperature readings for an unidentified alloy, sampled at 30-second intervals from 0 to 2,940 s. Plotting the series reveals a change in the cooling response.
+
+![Annotated cooling curve: temperature versus elapsed time.](alloy-cooling.svg)
+
+| Observation | Value |
+|---|---:|
+| Initial temperature | 267.0 °C |
+| Local minimum | 177.6 °C at 2,550 s |
+| Subsequent local maximum | 183.2 °C at 2,700 s |
+| Temperature rebound | 5.6 °C |
+
+**Engineering takeaway:** The temperature rebound and short thermal arrest are consistent with undercooling followed by recalescence during solidification. The curve alone does not establish the composition of the alloy. These are recorded coursework data; the individual experimental role and original measurement attribution have not been established.
+
 ## Fall 2024 — Pressure measurement and instrument calibration
 **AER309 · Basic Thermodynamics · Team laboratory**
 
